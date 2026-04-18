@@ -1,0 +1,316 @@
+{
+  "metadata": {
+    "analysis_timestamp": "2026-04-12T19:43:27.517842",
+    "word_count": 878,
+    "sentence_count": 60,
+    "reference_samples_used": 5
+  },
+  "gates": {
+    "gate_1_voice_fingerprint": {
+      "baseline_metrics": {
+        "sentence_stats": {
+          "mean_length": 18.112676056338028,
+          "std_dev": 11.593120789771588,
+          "short_ratio": 0.2300469483568075,
+          "long_ratio": 0.20187793427230047,
+          "alternation_score": 0.3018867924528302,
+          "min_length": 2,
+          "max_length": 71
+        },
+        "rhetorical_patterns": {
+          "question_rate": 1.4084507042253522,
+          "contrast_pivot_rate": 0.40257648953301123,
+          "em_dash_per_1000": 0.0
+        },
+        "topic_registers": {
+          "technology": {
+            "presence_score": 0.64,
+            "density": 0.008588298443370907
+          },
+          "business": {
+            "presence_score": 0.76,
+            "density": 0.010198604401502952
+          },
+          "personal_growth": {
+            "presence_score": 0.02,
+            "density": 0.00026838432635534085
+          }
+        },
+        "domain_synthesis_score": 0.5
+      },
+      "confidence": 1.0,
+      "recommendation": "Fingerprint established. Ready for draft comparison."
+    },
+    "gate_2_scoring_engine": {
+      "gate": "scoring_engine",
+      "score": 2,
+      "threshold": 25,
+      "status": "PASS",
+      "component_scores": {
+        "repetition": 2,
+        "sentence_uniformity": 0,
+        "hedging": 0,
+        "filler_openings": 0,
+        "passive_voice": 0,
+        "balanced_neutrality": 0
+      },
+      "primary_issues": [],
+      "confidence": 0.95,
+      "word_count": 878
+    },
+    "gate_3_brand_protection": {
+      "gate": "brand_protection",
+      "total_score": 5,
+      "minimum_threshold": 5,
+      "status": "PASS",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Would someone be more likely to hire me after reading this?",
+          "verdict": true,
+          "positive_signals": 3,
+          "negative_signals": 0,
+          "reasoning": "Demonstrates expertise and authority signals"
+        },
+        {
+          "id": 2,
+          "question": "Would a founder share this with their cofounder?",
+          "verdict": true,
+          "positive_signals": 3,
+          "negative_signals": 0,
+          "reasoning": "Contains actionable insight and contrarian perspective"
+        },
+        {
+          "id": 3,
+          "question": "Could a competitor screenshot this and use it against me?",
+          "verdict": true,
+          "positive_signals": 2,
+          "negative_signals": 0,
+          "reasoning": "Makes specific, sourced, fact-based claims"
+        },
+        {
+          "id": 4,
+          "question": "Does the reader finish feeling you're ahead of or behind them?",
+          "verdict": true,
+          "positive_signals": 1,
+          "negative_signals": 0,
+          "reasoning": "Positions you as a forward-thinking authority"
+        },
+        {
+          "id": 5,
+          "question": "Does this earn the right to charge premium rates?",
+          "verdict": true,
+          "positive_signals": 4,
+          "negative_signals": 1,
+          "reasoning": "Offers specific, differentiated value proposition"
+        }
+      ],
+      "recommendation": "Excellent. Content is brand-safe and positioning-strong."
+    },
+    "gate_4_voice_audit_pass1": {
+      "gate": "voice_audit_pass_1",
+      "generic_phrases_found": 0,
+      "threshold": 2,
+      "status": "PASS",
+      "findings": [],
+      "voice_match": {
+        "reference_vocab_size": 821,
+        "sentences_checked": 60,
+        "mismatch_count": 6,
+        "mismatch_rate": 0.1,
+        "flagged_sentences": [
+          {
+            "sentence": "A bestselling book, a certification program with a real reputation, and speaking credits from the mo...",
+            "voice_overlap": 0.09,
+            "issue": "Low vocabulary overlap with reference writing \u2014 could have been written by anyone"
+          },
+          {
+            "sentence": "Evergreen webinars seemed like the answer",
+            "voice_overlap": 0.0,
+            "issue": "Low vocabulary overlap with reference writing \u2014 could have been written by anyone"
+          },
+          {
+            "sentence": "The math looked clean",
+            "voice_overlap": 0.0,
+            "issue": "Low vocabulary overlap with reference writing \u2014 could have been written by anyone"
+          }
+        ],
+        "status": "PASS",
+        "verdict": "Writing vocabulary aligns with reference samples."
+      },
+      "template_analysis": {
+        "structure_adherence": 1.0,
+        "template_detected": "standard_problem_solution",
+        "paragraph_structure_variety": 0.6402045960092168,
+        "verdict": "High template adherence detected."
+      },
+      "self_reference_analysis": {
+        "self_reference_count": 10,
+        "density_per_1000_words": 11.389521640091116,
+        "threshold": 8.0,
+        "verdict": "Excessive self-reference"
+      },
+      "recommendation": "Review required: 6 sentence(s) with low reference voice overlap. Rewrite flagged sentences to sound more specifically like you."
+    },
+    "gate_5_voice_audit_pass2": {
+      "gate": "voice_audit_pass_2",
+      "overall_authenticity_score": 1.0,
+      "threshold": 0.7,
+      "status": "PASS_WITH_NOTES",
+      "findings": [
+        {
+          "issue": "rhythmic_flatness",
+          "flatness_score": 0.45049288049569924,
+          "threshold": "reference std_dev=11.6",
+          "mean_length": 14.633333333333333,
+          "std_deviation": 8.590627968250569,
+          "baseline_std_deviation": 11.593120789771588,
+          "verdict": "Rhythm matches reference writing.",
+          "severity": "none"
+        },
+        {
+          "issue": "clause_structure_rigidity",
+          "rigid_percentage": 21.666666666666668,
+          "threshold": 70,
+          "verdict": "Acceptable variation in clause positions.",
+          "severity": "none"
+        },
+        {
+          "issue": "idea_assembly_signals",
+          "explicit_transitions": 6,
+          "explicit_transition_rate": 0.1,
+          "baseline_rate": 0.2,
+          "delta": -0.1,
+          "verdict": "Transitions may be over/under-utilized.",
+          "severity": "none"
+        },
+        {
+          "issue": "opinionated_framing",
+          "strong_stance_ratio": 0.15,
+          "baseline_ratio": 0.1643192488262911,
+          "delta": -0.014,
+          "verdict": "Opinion strength matches reference writing.",
+          "severity": "none"
+        }
+      ],
+      "baseline_comparison": {
+        "issue": "rhythmic_flatness",
+        "flatness_score": 0.39343288424923895,
+        "threshold": 0.65,
+        "mean_length": 18.112676056338028,
+        "std_deviation": 11.593120789771588,
+        "verdict": "Good rhythm variation.",
+        "severity": "none"
+      },
+      "recommendation": "Excellent. Prose is naturally thought through with strong authenticity."
+    },
+    "gate_6_punctuation_forensics": {
+      "gate": "punctuation_forensics",
+      "overall_verdict": "PASS",
+      "threshold_score": 2,
+      "violations": 1,
+      "punctuation_analysis": [
+        {
+          "pattern": "em_dash_frequency",
+          "count": 3,
+          "per_1000_words": 3.416856492027335,
+          "baseline_low": 1,
+          "baseline_high": 3,
+          "flag_threshold": 4,
+          "verdict": "PASS - Within acceptable range",
+          "severity": "none"
+        },
+        {
+          "pattern": "staccato_sequences",
+          "sequences_found": 1,
+          "per_1000_words": 1.1389521640091116,
+          "baseline": 0.5,
+          "flag_threshold": 2,
+          "verdict": "WARNING - Slightly elevated but acceptable",
+          "severity": "minor"
+        },
+        {
+          "pattern": "hedging_density",
+          "hedging_sentences": 0,
+          "percentage": 0.0,
+          "flag_threshold": 20,
+          "verdict": "PASS - Normal opinionated expression",
+          "severity": "none"
+        },
+        {
+          "pattern": "filler_openings",
+          "count": 0,
+          "per_1000_words": 0.0,
+          "flag_threshold": 3,
+          "verdict": "PASS - Minimal filler",
+          "severity": "none"
+        },
+        {
+          "pattern": "parenthetical_overuse",
+          "count": 1,
+          "per_1000_words": 1.1389521640091116,
+          "flag_threshold": 4,
+          "verdict": "PASS - Natural usage",
+          "severity": "none"
+        },
+        {
+          "pattern": "ellipsis_usage",
+          "count": 0,
+          "per_1000_words": 0.0,
+          "flag_threshold": 1,
+          "verdict": "PASS - No artificial ellipses",
+          "severity": "none"
+        },
+        {
+          "pattern": "colon_usage",
+          "count": 0,
+          "list_colons": 0,
+          "per_1000_words": 0.0,
+          "flag_threshold": 1,
+          "verdict": "PASS - No non-list colons detected",
+          "severity": "none"
+        }
+      ],
+      "recommendation": "Pass. Minor punctuation patterns present but within acceptable range."
+    },
+    "gate_7_viewer_first": {
+      "gate": "viewer_first_filter",
+      "overall_verdict": "PASS",
+      "reader_centricity_score": 0.9219438116932422,
+      "threshold": 0.75,
+      "findings": [
+        {
+          "issue": "self_reference_density",
+          "percentage": 0.683371298405467,
+          "threshold": 15,
+          "verdict": "PASS - Appropriately balanced",
+          "severity": "none"
+        },
+        {
+          "issue": "reader_centric_language_ratio",
+          "ratio": 1.0,
+          "threshold": 0.7,
+          "verdict": "STRONG - Content is reader-focused",
+          "severity": "none"
+        },
+        {
+          "issue": "benefit_narrative_ratio",
+          "writer_narrative_percentage": 10.0,
+          "benefit_sentences": 4,
+          "threshold": 30,
+          "verdict": "PASS - Balanced narrative and benefit",
+          "severity": "none"
+        }
+      ],
+      "recommendation": "Excellent. Content is consistently reader-focused."
+    }
+  },
+  "summary": {
+    "final_verdict": "MINOR_REVISIONS_RECOMMENDED",
+    "critical_issues": [],
+    "recommendations": [],
+    "passing_gates": 6,
+    "total_gates": 7,
+    "recommendation_summary": "\u26a0 0 gate(s) require attention. Address the issues above."
+  }
+}
